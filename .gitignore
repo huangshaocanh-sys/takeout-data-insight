@@ -1,0 +1,28 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and local machine settings
+.idea/
+.vscode/
+
+# Generated data and reports
+data/raw/*
+data/processed/*
+reports/*
+scripts/data/
+scripts/reports/
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!reports/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
